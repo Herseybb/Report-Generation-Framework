@@ -1,0 +1,6 @@
+**/.ipynb_checkpoints/*
+.env
+.vscode/*
+**/__pycache__/*
+**/files/*
+notebooks/*

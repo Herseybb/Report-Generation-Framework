@@ -1,0 +1,125 @@
+{
+  "report_name": "aqi",
+  "fields": {
+
+    "reporting_status": {
+      "generator": "todo"
+    },
+
+    "opening_date": {
+      "generator": "todo"
+    },
+
+    "customers": {
+      "generator": "todo"
+    },
+
+    "complain_mode": {
+      "generator": "todo"
+    },
+
+    "product_family": {
+      "generator": "mapping",
+      "source": "devops",
+      "path": ["entities", "ticket", "product_family"]
+    },
+
+    "product_group": {
+      "generator": "mapping",
+      "source": "devops",
+      "path": ["entities", "ticket", "product_group"]
+    },
+
+    "report_no": {
+      "generator": "todo"
+    },
+
+    "title": {
+      "generator": "mapping",
+      "source": "devops",
+      "path": ["entities", "ticket", "title"]
+    },
+
+    "estimated_cost": {
+      "generator": "todo"
+    },
+
+    "reporting_criterion": {
+      "generator": "todo"
+    },
+
+    "vsq": {
+      "generator": "todo"
+    },
+
+    "impact_category": {
+      "generator": "todo"
+    },
+
+    "concerned_depts": {
+      "generator": "todo"
+    },
+
+    "qc_number": {
+      "generator": "mapping",
+      "source": "devops",
+      "path": ["entities", "ticket", "qc_number"]
+    },
+
+    "team_leader_8d": {
+      "generator": "mapping",
+      "source": "devops",
+      "path": ["entities", "ticket", "8d_leader"]
+    },
+
+    "customer_esclation_level": {
+      "generator": "mapping",
+      "source": "devops",
+      "path": ["entities", "ticket", "esclation"]
+    },
+
+    "liability": {
+      "generator": "todo"
+    },
+
+    "description": {
+      "generator": "rag",
+      "inputs":[
+        {"source": "devops", "type": "field", "field": "description"}
+      ],
+      "query_template": "Give me a summarised description of the issue. Using words no more than 200 words"
+    },
+
+    "direct_cause": {
+      "generator": "todo"
+    },
+
+    "risk_assessment": {
+      "generator": "todo"
+    },
+
+    "affected_qty": {
+      "generator": "todo"
+    },
+
+    "status_at_customer": {
+      "generator": "todo"
+    },
+
+    "containment_actions": {
+      "generator": "todo"
+    },
+
+    "rc_occurence": {
+      "generator": "todo"
+    },
+
+    "rc_nondetection": {
+      "generator": "todo"
+    },
+
+    "corrective_actions": {
+      "generator": "todo"
+    }
+  }
+}
